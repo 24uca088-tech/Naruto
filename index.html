@@ -3,242 +3,273 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#09090c">
-  <meta name="description" content="Discover your next favorite anime collectible, character, and piece of the worlds you love at Anime World.">
-  <title>ANIME WORLD — Collect Your Universe</title>
+  <meta name="theme-color" content="#090a0b">
+  <meta name="description" content="The personal portfolio of Raffik Kadhar, BCA student and aspiring software developer.">
+  <title>Raffik Kadhar | The Developer Collection</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="page-loader" id="page-loader" aria-label="Loading Anime World">
-    <span class="loader-mark">A<span>W</span></span>
-    <span class="loader-line"><i></i></span>
-    <span class="loader-caption">ENTERING THE ANIME WORLD</span>
+  <div class="loader" id="loader" aria-label="Loading portfolio">
+    <div class="loader-mark"><span>RK</span></div>
+    <p>PREPARING YOUR EXPERIENCE</p>
+    <div class="loader-line"><span></span></div>
   </div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
 
   <header class="site-header" id="top">
-    <a class="brand" href="#home" aria-label="Anime World home">
-      <span class="brand-mark">A<span>W</span></span>
-      <span class="brand-name">ANIME<span>WORLD</span></span>
+    <a class="brand" href="#home" aria-label="Raffik Kadhar, home">
+      <span class="brand-mark">RK</span>
+      <span class="brand-name">RAFFIK <span>KADHAR</span></span>
     </a>
-    <button class="mobile-menu-toggle icon-button" id="mobile-menu-toggle" aria-label="Open navigation" aria-expanded="false">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span>
     </button>
-    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
-      <a class="nav-link active" href="#home">Home</a>
-      <a class="nav-link" href="#characters">Characters</a>
-      <a class="nav-link" href="#collections">Collections</a>
-      <a class="nav-link" href="#shop">Shop</a>
-      <a class="nav-link" href="#about">About</a>
-      <a class="nav-link" href="#contact">Contact</a>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#about">Profile</a>
+      <a href="#skills">Performance</a>
+      <a href="#journey">Journey</a>
+      <a href="#experience">Experience</a>
+      <a href="#collection">Collection</a>
+      <a href="#contact" class="nav-contact">Get in touch <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
     </nav>
-    <div class="header-actions">
-      <button class="icon-button search-toggle" id="search-toggle" aria-label="Search">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.2 4.2"/></svg>
-      </button>
-      <button class="icon-button wishlist-open" id="wishlist-open" aria-label="Open wishlist">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 10.1-8.8 10.1S3.2 14 3.2 8.8a4.5 4.5 0 0 1 8.8-1.3 4.5 4.5 0 0 1 8.8 1.3Z"/></svg>
-        <span class="count-badge" id="wishlist-count">0</span>
-      </button>
-      <button class="icon-button cart-open" id="cart-open" aria-label="Open shopping cart">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
-        <span class="count-badge" id="cart-count">0</span>
-      </button>
-    </div>
-    <form class="search-panel" id="search-panel" role="search">
-      <label class="sr-only" for="site-search">Search characters and merchandise</label>
-      <input id="site-search" type="search" placeholder="Search characters, drops, collectibles..." autocomplete="off">
-      <span class="search-hint">PRESS ENTER TO EXPLORE</span>
-    </form>
   </header>
 
   <main>
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <img class="hero-art" id="hero-art" src="assets/pain-hero.svg" alt="" fetchpriority="high">
+      <div class="hero-photo" role="img" aria-label="Cinematic view of a Porsche sports car"></div>
       <div class="hero-shade"></div>
-      <div class="hero-grid"></div>
-      <div class="hero-particles" id="hero-particles" aria-hidden="true"></div>
       <div class="hero-content">
-        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT OBSESSION STARTS HERE</p>
-        <h1 id="hero-title">WELCOME TO<br><span>ANIME</span> WORLD<span class="hero-period">.</span></h1>
-        <p class="hero-subtitle">ENTER THE WORLD OF LEGENDARY<br class="desktop-break"> ANIME CHARACTERS</p>
-        <p class="hero-copy">The stories that move you. The legends you collect.<br>One universe, made for fans who feel it all.</p>
-        <div class="hero-buttons">
-          <a class="button button-primary" href="#characters">EXPLORE CHARACTERS <span aria-hidden="true">↗</span></a>
-          <a class="button button-glass" href="#shop"><span class="play-icon" aria-hidden="true">▶</span> SHOP COLLECTION</a>
-        </div>
-        <div class="hero-proof"><span class="proof-avatars"><i>N</i><i>G</i><i>L</i></span><span><strong>10K+</strong> fans in the universe</span><span class="proof-divider"></span><span class="proof-rating">★ 4.9</span></div>
-      </div>
-      <div class="hero-side-label">UNOFFICIAL FAN UNIVERSE <span>—</span> EST. MMXXIV</div>
-      <a class="hero-scroll" href="#characters"><span>SCROLL TO EXPLORE</span><i></i></a>
-      <div class="hero-index"><span>01</span> <i></i> 04</div>
-    </section>
-
-    <div class="ticker" aria-label="Anime World highlights">
-      <div class="ticker-track" aria-hidden="true">
-        <span>BUILT FOR THE FANDOM</span><i>✳</i><span>FIND YOUR LEGEND</span><i>✳</i><span>COLLECT YOUR UNIVERSE</span><i>✳</i><span>BUILT FOR THE FANDOM</span><i>✳</i><span>FIND YOUR LEGEND</span><i>✳</i><span>COLLECT YOUR UNIVERSE</span><i>✳</i>
-      </div>
-    </div>
-
-    <section class="section characters-section" id="characters">
-      <div class="section-heading reveal">
-        <div><p class="eyebrow"><span class="eyebrow-line"></span> CHOOSE YOUR SIDE</p><h2>LEGENDARY <span>CHARACTERS</span></h2></div>
-        <p class="section-intro">Icons, rivals, and world-changers.<br>Who belongs in your universe?</p>
-      </div>
-      <div class="filter-row reveal">
-        <div class="filter-chips" id="character-filters" aria-label="Filter characters by anime">
-          <button class="filter-chip is-active" data-filter="All">All characters <span>14</span></button>
-          <button class="filter-chip" data-filter="Naruto">Naruto</button>
-          <button class="filter-chip" data-filter="Dragon Ball">Dragon Ball</button>
-          <button class="filter-chip" data-filter="One Piece">One Piece</button>
-          <button class="filter-chip" data-filter="Jujutsu Kaisen">Jujutsu Kaisen</button>
-          <button class="filter-chip" data-filter="Other">Other worlds</button>
-        </div>
-        <span class="result-count" id="character-result-count">14 legends</span>
-      </div>
-      <div class="character-grid" id="character-grid" aria-live="polite"></div>
-      <div class="section-foot reveal"><span class="foot-rule"></span><span>THE WORLD IS YOURS TO DISCOVER</span><span class="foot-rule"></span></div>
-    </section>
-
-    <section class="trending-section">
-      <div class="section trending-inner">
-        <div class="section-heading reveal">
-          <div><p class="eyebrow"><span class="eyebrow-line"></span> WHAT THE FANDOM IS WATCHING</p><h2>TRENDING <span>ANIME</span></h2></div>
-          <p class="section-intro">The worlds making noise<br>right now.</p>
-        </div>
-        <div class="trending-list">
-          <button class="trend-card trend-naruto reveal" data-trend="Naruto"><span class="trend-index">01</span><span class="trend-kanji">火</span><span class="trend-name">NARUTO</span><span class="trend-arrow">↗</span></button>
-          <button class="trend-card trend-jujutsu reveal" data-trend="Jujutsu Kaisen"><span class="trend-index">02</span><span class="trend-kanji">呪</span><span class="trend-name">JUJUTSU KAISEN</span><span class="trend-arrow">↗</span></button>
-          <button class="trend-card trend-onepiece reveal" data-trend="One Piece"><span class="trend-index">03</span><span class="trend-kanji">☠</span><span class="trend-name">ONE PIECE</span><span class="trend-arrow">↗</span></button>
-          <button class="trend-card trend-dragon reveal" data-trend="Dragon Ball"><span class="trend-index">04</span><span class="trend-kanji">龍</span><span class="trend-name">DRAGON BALL</span><span class="trend-arrow">↗</span></button>
+        <p class="eyebrow hero-eyebrow"><span></span> THE DEVELOPER COLLECTION · EST. 2026</p>
+        <h1 id="hero-title">RAFFIK<br><span>KADHAR</span></h1>
+        <p class="hero-subtitle">ASPIRING SOFTWARE DEVELOPER</p>
+        <p class="hero-description">Curiosity in the driver's seat.<br>Code built for the journey ahead.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#about">Explore my portfolio <i class="fa-solid fa-arrow-down"></i></a>
+          <a class="button button-outline" href="assets/resume/raffik-kadhar-resume.pdf" download>Download resume <i class="fa-solid fa-download"></i></a>
         </div>
       </div>
-    </section>
-
-    <section class="popular-section">
-      <div class="popular-backdrop" aria-hidden="true"></div>
-      <div class="section popular-inner">
-        <div class="popular-copy reveal">
-          <p class="eyebrow"><span class="eyebrow-line"></span> FAN FAVORITES</p>
-          <h2>THE ONES<br>WHO <span>STAY</span><br>WITH YOU.</h2>
-          <p>Some characters don't just make an entrance. They leave a mark. Meet the icons our community can't stop talking about.</p>
-          <a class="text-link" href="#characters">MEET THE LEGENDS <span>↗</span></a>
-        </div>
-        <div class="popular-feature reveal">
-          <div class="popular-image" id="popular-image"></div>
-          <div class="popular-overlay">
-            <div><span class="popular-label">THE MOST WANTED</span><h3>ITACHI<br>UCHIHA</h3></div>
-            <button class="round-arrow" data-character="Itachi Uchiha" aria-label="View Itachi Uchiha details">↗</button>
-          </div>
-          <span class="popular-stamp">TOP<br>01</span>
-        </div>
-        <div class="popular-stats reveal"><div><strong>14</strong><span>ICONIC CHARACTERS</span></div><i></i><div><strong>06</strong><span>ANIME UNIVERSES</span></div><i></i><div><strong>∞</strong><span>WAYS TO BE A FAN</span></div></div>
+      <div class="hero-bottom">
+        <span>01 / 07 <i></i> A PROFILE IN PROGRESS</span>
+        <a href="#about" aria-label="Scroll to profile"><span class="scroll-line"></span> SCROLL TO DISCOVER</a>
+        <span class="hero-location"><i class="fa-solid fa-location-dot"></i> ATTUR, TAMIL NADU</span>
       </div>
-    </section>
-
-    <section class="section collections-section" id="collections">
-      <div class="section-heading reveal">
-        <div><p class="eyebrow"><span class="eyebrow-line"></span> FIND YOUR WORLD</p><h2>FEATURED <span>COLLECTIONS</span></h2></div>
-        <a class="text-link" href="#shop">EXPLORE THE SHOP <span>↗</span></a>
-      </div>
-      <div class="collection-grid">
-        <a class="collection-card collection-naruto reveal" href="#shop" data-collection="Naruto">
-          <div class="collection-art"><span>火</span><i class="collection-orbit"></i></div>
-          <div class="collection-info"><span>THE WILL OF FIRE</span><h3>SHINOBI<br>LEGACY</h3><span class="collection-cta">EXPLORE COLLECTION ↗</span></div>
-          <span class="collection-number">01 / 03</span>
-        </a>
-        <a class="collection-card collection-cursed reveal" href="#shop" data-collection="Jujutsu Kaisen">
-          <div class="collection-art"><span>呪</span><i class="collection-orbit"></i></div>
-          <div class="collection-info"><span>CURSED ENERGY</span><h3>JUJUTSU<br>AFTER DARK</h3><span class="collection-cta">EXPLORE COLLECTION ↗</span></div>
-          <span class="collection-number">02 / 03</span>
-        </a>
-        <a class="collection-card collection-pirate reveal" href="#shop" data-collection="One Piece">
-          <div class="collection-art"><span>☠</span><i class="collection-orbit"></i></div>
-          <div class="collection-info"><span>SET SAIL FOR MORE</span><h3>GRAND LINE<br>GOODS</h3><span class="collection-cta">EXPLORE COLLECTION ↗</span></div>
-          <span class="collection-number">03 / 03</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="shop-section" id="shop">
-      <div class="section shop-inner">
-        <div class="section-heading reveal">
-          <div><p class="eyebrow"><span class="eyebrow-line"></span> BRING THE UNIVERSE HOME</p><h2>BEST SELLING <span>MERCH</span></h2></div>
-          <p class="section-intro">Made for your shelves, your fits,<br>and every space in between.</p>
-        </div>
-        <div class="shop-toolbar reveal">
-          <div class="shop-tabs" id="product-filters">
-            <button class="shop-tab is-active" data-filter="All">All drops</button>
-            <button class="shop-tab" data-filter="Figures">Figures</button>
-            <button class="shop-tab" data-filter="Apparel">Apparel</button>
-            <button class="shop-tab" data-filter="Art &amp; Decor">Art &amp; decor</button>
-            <button class="shop-tab" data-filter="Accessories">Accessories</button>
-          </div>
-          <label class="sort-control">SORT BY <select id="sort-products" aria-label="Sort products"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></label>
-        </div>
-        <div class="product-grid" id="product-grid" aria-live="polite"></div>
-        <div class="shop-bottom reveal"><p>YOUR NEXT FAVORITE THING IS AROUND THE CORNER.</p><a class="button button-outline" href="#collections">DISCOVER EXCLUSIVE DROPS <span>↗</span></a></div>
-      </div>
-    </section>
-
-    <section class="section arrivals-section" id="new-arrivals">
-      <div class="section-heading reveal">
-        <div><p class="eyebrow"><span class="eyebrow-line"></span> FRESH FROM THE MULTIVERSE</p><h2>NEW <span>ARRIVALS</span></h2></div>
-        <p class="section-intro">Just dropped. Ready for<br>your collection.</p>
-      </div>
-      <div class="product-grid arrivals-grid" id="new-arrivals-grid"></div>
-    </section>
-
-    <section class="new-drop-section">
-      <div class="drop-art" aria-hidden="true"><div class="drop-aura"></div><span>AW</span><i></i></div>
-      <div class="drop-copy reveal"><p class="eyebrow"><span class="eyebrow-line"></span> LIMITED RUN / NO RESTOCK</p><h2>FOR THE<br><span>ONES WHO</span><br>KNOW.</h2><p>The rare finds. The conversation starters. The pieces that say everything without saying a word.</p><a class="button button-primary" href="#shop">SHOP THE EXCLUSIVE DROP <span>↗</span></a></div>
-      <div class="drop-side-note">EXCLUSIVE COLLECTION <span>VOL. 01</span></div>
+      <div class="hero-index">RK<span>.</span></div>
     </section>
 
     <section class="section about-section" id="about">
-      <div class="about-symbol reveal"><span>AW</span><i></i><small>ANIME WORLD · EST. MMXXIV</small></div>
-      <div class="about-copy reveal"><p class="eyebrow"><span class="eyebrow-line"></span> A HOME FOR THE FANDOM</p><h2>MORE THAN<br>MERCH. <span>IT'S<br>YOUR WORLD.</span></h2><p>Anime World is a fan-first destination for the stories, characters, and collectibles that stay with us long after the credits roll. Explore iconic universes, discover new favorites, and find pieces that feel like they were made for your shelf.</p><p>Whether you grew up with the classics or just found your next obsession, there's a place for you here.</p><a class="text-link" href="#characters">FIND YOUR NEXT OBSESSION <span>↗</span></a></div>
-      <div class="about-footnote">CREATED FOR FANS.<br>INSPIRED BY THE WORLDS WE LOVE.</div>
+      <div class="section-kicker reveal"><span>01</span> THE OWNER'S PROFILE <i></i></div>
+      <div class="about-grid">
+        <div class="profile-visual reveal">
+          <div class="profile-frame">
+            <div class="profile-image" role="img" aria-label="Profile placeholder with the initials RK">
+              <span class="profile-monogram">RK<span>.</span></span>
+              <span class="profile-image-label">PROFILE PORTRAIT<br>PLACEHOLDER</span>
+            </div>
+            <div class="profile-outline"></div>
+            <div class="profile-stamp"><span>BASED IN</span><strong>ATTUR</strong><small>TAMIL NADU, INDIA</small></div>
+          </div>
+          <div class="profile-caption"><span>01 — OWNER</span><span>THE PERSON BEHIND THE CODE</span></div>
+        </div>
+        <div class="about-copy reveal">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Driven by ideas.<br><span>Built to learn.</span></h2>
+          <p class="lead">I'm Raffik Kadhar, a motivated third-year BCA student with a strong foundation in programming and web development.</p>
+          <p class="body-copy">I enjoy solving problems, learning how software works, and collaborating with others. I'm currently looking for an internship or entry-level opportunity where I can contribute, grow, and turn thoughtful ideas into useful experiences.</p>
+          <div class="about-facts">
+            <div><span>01</span><strong>Problem solver</strong></div>
+            <div><span>02</span><strong>Curious learner</strong></div>
+            <div><span>03</span><strong>Team-minded</strong></div>
+          </div>
+          <a class="text-link" href="#journey">Know more about my journey <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-kicker"><span>02</span> PERFORMANCE SPECIFICATION <i></i></div>
+          <h2>My technical <span>toolkit.</span></h2>
+        </div>
+        <p>No artificial rankings. Just the languages and tools<br>I'm building with, one project at a time.</p>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><span class="skill-number">01 / CODE</span><i class="fa-brands fa-python skill-icon"></i><h3>Python</h3><p>Programming language</p><div class="skill-track"><span></span></div></article>
+        <article class="skill-card reveal"><span class="skill-number">02 / CODE</span><i class="fa-brands fa-java skill-icon"></i><h3>Java</h3><p>Core programming</p><div class="skill-track"><span></span></div></article>
+        <article class="skill-card reveal"><span class="skill-number">03 / CODE</span><span class="skill-c-letter">C</span><h3>C</h3><p>Programming language</p><div class="skill-track"><span></span></div></article>
+        <article class="skill-card reveal"><span class="skill-number">04 / WEB</span><i class="fa-brands fa-html5 skill-icon"></i><h3>HTML</h3><p>Web development</p><div class="skill-track"><span></span></div></article>
+      </div>
+      <div class="skill-footnote reveal"><i class="fa-solid fa-circle-info"></i> Visual accents are decorative and do not represent proficiency scores.</div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-kicker"><span>03</span> THE JOURNEY <i></i></div>
+          <h2>Learning in <span>motion.</span></h2>
+        </div>
+        <p>Every milestone adds a new perspective.<br>Here's where the journey stands today.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-marker"><span>01</span></div>
+          <div class="timeline-card">
+            <div class="timeline-top"><span>UNDERGRADUATE · CURRENT</span><span>01 / 03</span></div>
+            <h3>Bachelor of Computer Applications</h3>
+            <p class="timeline-place"><i class="fa-solid fa-building-columns"></i> Muthayammal College of Arts and Science</p>
+            <div class="timeline-bottom"><span>Current aggregate</span><strong>63.3%</strong></div>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-marker"><span>02</span></div>
+          <div class="timeline-card">
+            <div class="timeline-top"><span>HIGHER SECONDARY</span><span>02 / 03</span></div>
+            <h3>12th Standard</h3>
+            <p class="timeline-place"><i class="fa-solid fa-graduation-cap"></i> Higher Secondary education</p>
+            <div class="timeline-bottom"><span>Percentage</span><strong>47.6%</strong></div>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-marker"><span>03</span></div>
+          <div class="timeline-card">
+            <div class="timeline-top"><span>SECONDARY</span><span>03 / 03</span></div>
+            <h3>10th Standard</h3>
+            <p class="timeline-place"><i class="fa-solid fa-book-open"></i> Secondary School education</p>
+            <div class="timeline-bottom"><span>Percentage</span><strong>45.3%</strong></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience-section" id="experience">
+      <div class="experience-image" role="img" aria-label="Sports car detail in a dark studio"></div>
+      <div class="experience-overlay"></div>
+      <div class="experience-content reveal">
+        <div class="section-kicker"><span>04</span> EXPERIENCE GARAGE <i></i></div>
+        <p class="eyebrow">15-DAY INTERNSHIP</p>
+        <h2>Core Java.<br><span>Hands-on learning.</span></h2>
+        <h3>Java Programming Intern <span>— Optimus Technccrates</span></h3>
+        <p class="experience-description">A practical introduction to Core Java, programming concepts, and problem-solving through hands-on tasks and coding best practices.</p>
+        <div class="experience-points">
+          <div><i class="fa-solid fa-code"></i><span>Core Java foundations</span></div>
+          <div><i class="fa-solid fa-lightbulb"></i><span>Practical problem-solving</span></div>
+          <div><i class="fa-solid fa-list-check"></i><span>Hands-on coding tasks</span></div>
+        </div>
+      </div>
+      <div class="wheel-showcase" aria-hidden="true">
+        <div class="wheel-rim">
+          <div class="wheel-spokes"></div>
+          <div class="wheel-hub"><span>RK</span></div>
+        </div>
+      </div>
+      <div class="experience-side-label">WORKSHOP / 01</div>
+    </section>
+
+    <section class="section certificate-section" id="certificates">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-kicker"><span>05</span> ACHIEVEMENTS SHOWROOM <i></i></div>
+          <h2>Learning, <span>recognized.</span></h2>
+        </div>
+        <p>Certificates listed from my resume.<br>Document files can be added when available.</p>
+      </div>
+      <div class="certificate-grid">
+        <article class="certificate-card reveal">
+          <div class="certificate-art"><span>RK / CERTIFICATE</span><i class="fa-solid fa-leaf"></i><b>MongoDB</b><small>DOCUMENT NOT PROVIDED</small></div>
+          <div class="certificate-info"><div><span>DATABASE</span><h3>MongoDB</h3></div><button class="icon-button placeholder-action" type="button" data-title="MongoDB certificate" aria-label="Certificate document unavailable"><i class="fa-solid fa-arrow-up-right-from-square"></i></button></div>
+        </article>
+        <article class="certificate-card reveal">
+          <div class="certificate-art certificate-art-silver"><span>RK / CERTIFICATE</span><i class="fa-solid fa-award"></i><b>NSPC</b><small>DOCUMENT NOT PROVIDED</small></div>
+          <div class="certificate-info"><div><span>ACHIEVEMENT</span><h3>NSPC</h3></div><button class="icon-button placeholder-action" type="button" data-title="NSPC certificate" aria-label="Certificate document unavailable"><i class="fa-solid fa-arrow-up-right-from-square"></i></button></div>
+        </article>
+        <article class="certificate-card reveal">
+          <div class="certificate-art certificate-art-gold"><span>RK / CERTIFICATE</span><i class="fa-brands fa-java"></i><b>Programming in Java</b><small>OPTIMUS TECHNOCCRATES</small></div>
+          <div class="certificate-info"><div><span>PROGRAMMING</span><h3>Programming in Java</h3></div><button class="icon-button placeholder-action" type="button" data-title="Programming in Java certificate" aria-label="Certificate document unavailable"><i class="fa-solid fa-arrow-up-right-from-square"></i></button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="collection-section" id="collection">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-kicker"><span>06</span> FEATURED VEHICLES <i></i></div>
+          <h2>The project <span>collection.</span></h2>
+        </div>
+        <p>My project details are not included in the resume.<br>These spaces are ready for real work—no invented builds.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-image project-image-one" role="img" aria-label="Dark premium car showroom placeholder"><span>PROJECT SLOT / 01</span><i class="fa-solid fa-car-side"></i><div class="project-watermark">01</div></div>
+          <div class="project-details"><div class="project-label">YOUR PROJECT HERE</div><h3>Featured project</h3><p>Add your project name, what it does, and the problem it solves.</p><div class="tech-tags"><span>Technologies to add</span></div><div class="project-actions"><button class="button button-small button-outline placeholder-action" type="button" data-title="Project 01">GitHub <i class="fa-brands fa-github"></i></button><button class="button button-small button-gold placeholder-action" type="button" data-title="Project 01">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></button></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image project-image-two" role="img" aria-label="Premium sports car placeholder"><span>PROJECT SLOT / 02</span><i class="fa-solid fa-gauge-high"></i><div class="project-watermark">02</div></div>
+          <div class="project-details"><div class="project-label">YOUR PROJECT HERE</div><h3>Featured project</h3><p>Replace this card with a real build and a short, clear description.</p><div class="tech-tags"><span>Technologies to add</span></div><div class="project-actions"><button class="button button-small button-outline placeholder-action" type="button" data-title="Project 02">GitHub <i class="fa-brands fa-github"></i></button><button class="button button-small button-gold placeholder-action" type="button" data-title="Project 02">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></button></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image project-image-three" role="img" aria-label="Luxury car in a studio placeholder"><span>PROJECT SLOT / 03</span><i class="fa-solid fa-code"></i><div class="project-watermark">03</div></div>
+          <div class="project-details"><div class="project-label">YOUR PROJECT HERE</div><h3>Featured project</h3><p>Showcase another project here when you're ready to share it.</p><div class="tech-tags"><span>Technologies to add</span></div><div class="project-actions"><button class="button button-small button-outline placeholder-action" type="button" data-title="Project 03">GitHub <i class="fa-brands fa-github"></i></button><button class="button button-small button-gold placeholder-action" type="button" data-title="Project 03">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></button></div></div>
+        </article>
+      </div>
+      <div class="collection-note"><i class="fa-solid fa-circle-info"></i> Replace these clearly marked placeholders with your actual projects and links.</div>
     </section>
 
     <section class="contact-section" id="contact">
-      <div class="section contact-inner">
-        <div class="contact-copy reveal"><p class="eyebrow"><span class="eyebrow-line"></span> OUR INBOX IS OPEN</p><h2>LET'S TALK<br><span>ANIME.</span></h2><p>Questions about a drop? Want to tell us what you want to see next? We're all ears.</p><div class="contact-email"><span>FIND US AT</span><a href="mailto:hello@animeworld.example">HELLO@ANIMEWORLD.EXAMPLE ↗</a></div><div class="social-links"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">IG</a><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TK</a><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YT</a><span>FOLLOW THE UNIVERSE</span></div></div>
+      <div class="contact-background"></div>
+      <div class="section contact-layout">
+        <div class="contact-copy reveal">
+          <div class="section-kicker"><span>07</span> BOOK A CONVERSATION <i></i></div>
+          <p class="eyebrow">THE NEXT MILE STARTS HERE</p>
+          <h2>Let's build<br><span>what's next.</span></h2>
+          <p class="contact-intro">Open to internship and entry-level software developer opportunities. Reach out and let's talk.</p>
+          <div class="contact-details">
+            <a href="mailto:raffikkadhar2021@gmail.com"><span class="contact-icon"><i class="fa-regular fa-envelope"></i></span><span><small>EMAIL</small><strong>raffikkadhar2021@gmail.com</strong></span></a>
+            <a href="tel:+916385732670"><span class="contact-icon"><i class="fa-solid fa-phone"></i></span><span><small>PHONE</small><strong>+91 63857 32670</strong></span></a>
+            <div><span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span><span><small>LOCATION</small><strong>Attur, Tamil Nadu, India</strong></span></div>
+          </div>
+          <div class="contact-buttons">
+            <a class="button button-gold" href="mailto:raffikkadhar2021@gmail.com">Email me <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <a class="button button-outline" href="tel:+916385732670">Call me <i class="fa-solid fa-phone"></i></a>
+            <a class="button button-outline" href="https://wa.me/916385732670" target="_blank" rel="noopener noreferrer">WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+            <a class="button button-outline" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn <i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
         <form class="contact-form reveal" id="contact-form">
-          <div class="form-pair"><label>YOUR NAME<input name="name" type="text" placeholder="How should we call you?" required minlength="2"></label><label>EMAIL ADDRESS<input name="email" type="email" placeholder="you@example.com" required></label></div>
-          <label>WHAT'S ON YOUR MIND?<textarea name="message" rows="4" placeholder="Tell us everything..." required minlength="8"></textarea></label>
-          <button class="button button-primary" type="submit">SEND YOUR MESSAGE <span>↗</span></button>
-          <p class="form-note">We'll never share your details. Just fans talking to fans.</p>
+          <div class="form-heading"><span>01 / MESSAGE</span><h3>Send an enquiry</h3></div>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="How should I address you?" required minlength="2">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="What would you like to discuss?" required minlength="3">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me a little about it..." required minlength="10"></textarea>
+          <button class="button button-gold form-submit" type="submit">Compose email <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="form-note" id="form-status" role="status">This form opens your email app; it does not send data to a server.</p>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="#home"><span class="brand-mark">A<span>W</span></span><span class="brand-name">ANIME<span>WORLD</span></span></a>
-    <p>THE UNIVERSE IS BETTER TOGETHER.</p>
-    <span>© 2026 ANIME WORLD. MADE FOR FANS.</span>
-    <a class="back-top" href="#top">BACK TO TOP ↑</a>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">RK</span><span class="brand-name">RAFFIK <span>KADHAR</span></span></a>
+    <p>BCA STUDENT <i></i> ASPIRING SOFTWARE DEVELOPER</p>
+    <div class="footer-socials">
+      <a href="mailto:raffikkadhar2021@gmail.com" aria-label="Email Raffik"><i class="fa-regular fa-envelope"></i></a>
+      <a href="tel:+916385732670" aria-label="Call Raffik"><i class="fa-solid fa-phone"></i></a>
+      <a href="https://wa.me/916385732670" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Raffik"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> RAFFIK KHADAR. ALL RIGHTS RESERVED.</span><a href="#home">BACK TO THE ENTRANCE <i class="fa-solid fa-arrow-up"></i></a></div>
   </footer>
 
-  <div class="drawer-backdrop" id="drawer-backdrop"></div>
-  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
-    <div class="drawer-header"><div><span class="drawer-kicker">YOUR UNIVERSE, YOUR PICKS</span><h2>THE CART <span id="drawer-item-count">(0)</span></h2></div><button class="icon-button drawer-close" aria-label="Close cart">×</button></div>
-    <div class="cart-items" id="cart-items"></div>
-    <div class="cart-empty" id="cart-empty"><span class="empty-orbit">✳</span><h3>NOTHING IN ORBIT. YET.</h3><p>Your next favorite is waiting to be found.</p><button class="text-link" data-close-drawer>EXPLORE THE SHOP <span>↗</span></button></div>
-    <div class="cart-summary" id="cart-summary"><div class="cart-subtotal"><span>SUBTOTAL</span><strong id="cart-total">₹0</strong></div><p>Shipping calculated at checkout.</p><button class="button button-primary checkout-button" id="checkout-button">CHECK OUT <span>↗</span></button><button class="continue-shopping" data-close-drawer>KEEP EXPLORING</button></div>
-  </aside>
-
-  <div class="modal-backdrop" id="modal-backdrop" role="presentation"></div>
-  <section class="character-modal" id="character-modal" role="dialog" aria-modal="true" aria-labelledby="modal-character-name" aria-hidden="true">
-    <button class="icon-button modal-close" id="modal-close" aria-label="Close character details">×</button>
-    <div class="modal-art" id="modal-art"></div>
-    <div class="modal-copy"><p class="eyebrow" id="modal-series"></p><h2 id="modal-character-name"></h2><p id="modal-description"></p><div class="modal-quote">“THE LEGEND IS YOURS TO CARRY.”</div><button class="button button-primary" id="modal-collect">ADD TO COLLECTION <span>↗</span></button></div>
-  </section>
-
-  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
 </body>
 </html>
