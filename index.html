@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090812">
+  <meta name="description" content="Discover collectible anime-inspired figures and gear at ANIME WORLD.">
+  <title>ANIME WORLD — Ultimate Anime Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span class="announcement-spark">✦</span> FREE SHIPPING ON ORDERS OVER ₹2,499 <span class="announcement-divider">/</span> MADE FOR FANS, ALWAYS <span class="announcement-spark">✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Anime World home">
+      <span class="brand-mark" aria-hidden="true">A<span>✦</span></span>
+      <span class="brand-copy">ANIME<span>WORLD</span><small>ULTIMATE ANIME STORE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a>
+      <a href="#shop">Collections</a>
+      <a href="#about">Our story</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button wishlist-nav" id="wishlistToggle" aria-label="Show wishlist" title="Show wishlist">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg>
+        <span class="wishlist-count" id="wishlistCount" hidden>0</span>
+      </button>
+      <button class="cart-button" id="openCart" aria-label="Open shopping cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg>
+        <span>Cart</span><span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle icon-button" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-one"></div><div class="hero-orb hero-orb-two"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT OBSESSION STARTS HERE</p>
+        <h1 id="heroTitle">ENTER THE<br>WORLD OF <span>ANIME</span><i>.</i></h1>
+        <p class="hero-subtitle">Discover Your Favourite Anime Collection</p>
+        <p class="hero-description">Iconic heroes. Legendary stories. Your shelf deserves its own main character.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#shop">SHOP NOW <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#featured">EXPLORE ANIME <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-proof"><div class="proof-avatars" aria-hidden="true"><span>✦</span><span>✧</span><span>★</span></div><p><strong>10k+</strong> fans found their fandom</p></div>
+      </div>
+      <div class="hero-art" id="featured" aria-label="Featured anime-inspired collectibles">
+        <div class="hero-art-glow"></div>
+        <div class="hero-character hero-character-back"><div class="character-hair"></div><div class="character-face"><span></span><span></span></div><div class="character-body"></div></div>
+        <div class="hero-character hero-character-front"><div class="character-hair"></div><div class="character-face"><span></span><span></span></div><div class="character-body"></div></div>
+        <div class="hero-art-label"><span>NEW DROP</span><strong>LEGENDS<br>NEVER REST</strong><small>COLLECT YOUR HERO</small></div>
+        <span class="floating-star star-a">✦</span><span class="floating-star star-b">✧</span><span class="floating-star star-c">✦</span>
+        <div class="hero-side-note">ANIME CULTURE <span>—</span> COLLECTIBLE ART</div>
+      </div>
+      <div class="hero-bottom"><span>01 — 04</span><span class="hero-bottom-line"></span><span>SCROLL TO DISCOVER <b>↓</b></span></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Store benefits">
+      <div><span class="trust-icon">✧</span><span>FAN-FAVOURITE FINDS</span></div>
+      <div><span class="trust-icon">◇</span><span>QUALITY YOU CAN FEEL</span></div>
+      <div><span class="trust-icon">↗</span><span>SHIPS ACROSS INDIA</span></div>
+      <div><span class="trust-icon">♡</span><span>MADE FOR YOUR FANDOM</span></div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop" aria-labelledby="shopTitle">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> THE GOOD STUFF</p><h2 id="shopTitle">FIND YOUR <span>FANDOM</span></h2></div>
+        <p class="section-description">A little piece of your favourite universe, made for your everyday.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="shop-tabs" role="group" aria-label="Filter by anime">
+          <button class="filter-chip active" data-category="All" aria-pressed="true">All finds</button>
+          <button class="filter-chip" data-category="Naruto" aria-pressed="false">Naruto</button>
+          <button class="filter-chip" data-category="Dragon Ball" aria-pressed="false">Dragon Ball</button>
+          <button class="filter-chip" data-category="One Piece" aria-pressed="false">One Piece</button>
+          <button class="filter-chip" data-category="Jujutsu Kaisen" aria-pressed="false">Jujutsu Kaisen</button>
+          <button class="filter-chip" data-category="Demon Slayer" aria-pressed="false">Demon Slayer</button>
+          <button class="filter-chip" data-category="Attack on Titan" aria-pressed="false">Attack on Titan</button>
+        </div>
+        <div class="shop-tools">
+          <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="searchInput" type="search" placeholder="Find your hero..." aria-label="Search products"></label>
+          <label class="sort-control"><span class="sr-only">Sort products</span><select id="sortSelect"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="rating">Top rated</option></select></label>
+        </div>
+      </div>
+      <div class="results-line"><p id="resultsSummary">Showing all fan favourites</p><button class="clear-filters" id="clearFilters" hidden>Clear filters <span>×</span></button></div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><span>✧</span><h3>No heroes found</h3><p>Try another name or clear your filters.</p><button class="button button-secondary" id="emptyReset">SEE ALL FINDS</button></div>
+    </section>
+
+    <section class="collection-banner section-wrap" aria-label="Featured collection">
+      <div class="banner-orbit"></div><div class="banner-copy"><p class="eyebrow">YOUR SPACE. YOUR STORY.</p><h2>MAKE ROOM FOR<br><span>LEGENDARY.</span></h2><a href="#shop" class="text-link">SHOP THE COLLECTION <span>↗</span></a></div>
+      <div class="banner-stats"><div><strong>12</strong><span>ICONIC CHARACTERS</span></div><i></i><div><strong>∞</strong><span>WAYS TO FAN OUT</span></div></div>
+      <span class="banner-spark">✦</span>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div><p class="eyebrow"><span class="eyebrow-line"></span> MORE THAN MERCH</p><h2>FOR THE ONES WHO<br><span>GET IT.</span></h2></div>
+      <p>We believe fandom is a feeling. ANIME WORLD brings together the characters, stories and little details that make your world feel more like you. Pick a favourite. Make it yours.</p>
+      <a href="#shop" aria-label="Explore the collection">EXPLORE THE COLLECTION <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">A<span>✦</span></span><span class="brand-copy">ANIME<span>WORLD</span><small>ULTIMATE ANIME STORE</small></span></a><p>Made with ✦ for the fandom.</p><span>© 2026 ANIME WORLD. ALL GOOD THINGS RESERVED.</span></footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR FANDOM, IN A BAG</p><h2 id="cartTitle">YOUR CART <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>♡</span><h3>Your cart is waiting for a hero.</h3><p>Find something that feels like your universe.</p><button class="button button-primary" id="continueShopping">FIND YOUR FAVOURITE <span>↗</span></button></div>
+    <div class="cart-summary" id="cartSummary" hidden><div class="shipping-note"><span>✧</span> Free shipping on orders over ₹2,499</div><div class="subtotal"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="button button-primary checkout-button" id="checkoutButton">CHECK OUT <span>↗</span></button></div>
+  </aside>
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
